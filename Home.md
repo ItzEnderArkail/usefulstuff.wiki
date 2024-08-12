@@ -1,1 +1,1 @@
-Welcome to the usefulstuff wiki!
+I store my useful stuff here, alternatives to other programs or things like that
