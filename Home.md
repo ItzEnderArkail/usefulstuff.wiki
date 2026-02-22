@@ -1,1 +1,1 @@
-I store my useful stuff here, alternatives to other programs or things like that
+cosas que uso a diario o que encuentro interesantes
