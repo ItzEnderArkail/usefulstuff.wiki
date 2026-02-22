@@ -1,1 +1,1 @@
-cosas que uso a diario o que encuentro interesantes
+stuff i use daily or find interesting
