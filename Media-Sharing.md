@@ -1,4 +1,4 @@
-# stuff i found cool or i use to share files
+# Stuff i found cool or i use to share files
 
 [Streamshare](https://streamshare.wireway.ch/) (used to share downloadable files similar to mediafire/google drive)
 
