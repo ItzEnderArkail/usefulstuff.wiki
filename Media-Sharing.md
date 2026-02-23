@@ -1,4 +1,4 @@
-# Stuff i found cool or i use to share files
+# files/media sharing related
 
 [**Streamshare**](https://streamshare.wireway.ch/) (WEB)
 - Share downloadable files similar to mediafire/google drive, i don't know for how long they stay uploaded
