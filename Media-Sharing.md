@@ -14,3 +14,6 @@
 
 [**File Garden**](https://filegarden.com/)
 + Share downloadable files similar to streamshare, videos or images can embed in discord if used and they stay permanently uploaded but with a 100MB upload limit.
+
+[**Buzzheavier**](https://buzzheavier.com/)
++ the simplest website to share files no matter the size
