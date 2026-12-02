@@ -1,4 +1,4 @@
-# if windows media player is not enough for you (i honestly just use the windows 10 version of it)
+# if windows media player is not enough for you
 
 [**MPC-HC**](https://github.com/mpc-hc/mpc-hc)
 - What i personally use as of 2026, really lightweight media player that hasn't been updated since 2020, if you want more updates you can try this [fork](https://github.com/clsid2/mpc-hc)
